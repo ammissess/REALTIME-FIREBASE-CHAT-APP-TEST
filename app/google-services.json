@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "637545892283",
+    "project_id": "chatapprealtime-bb2df",
+    "storage_bucket": "chatapprealtime-bb2df.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:637545892283:android:eadb96db5f1894633e1c9e",
+        "android_client_info": {
+          "package_name": "com.example.chatapprealtime"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "637545892283-8dr993e3sssktmohtj2qk6t2udn76q6c.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.chatapprealtime",
+            "certificate_hash": "218909e483f67010de576774b94ad72c1b6fcadb"
+          }
+        },
+        {
+          "client_id": "637545892283-7hv77eg08mib79js53pn4dsugj2h4uc6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfMsguE9z9yajv2tgLId8W0OXnSSzm7OI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "637545892283-7hv77eg08mib79js53pn4dsugj2h4uc6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
